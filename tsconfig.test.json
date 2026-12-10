@@ -1,0 +1,10 @@
+{
+  // ts-jest compiles for the CommonJS Jest runtime, while the extension bundle itself is
+  // built as ESM by webpack. Only the module resolution differs from tsconfig.json.
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "types": ["jest", "node"]
+  }
+}
